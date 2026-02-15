@@ -11,7 +11,7 @@
 I’m a passionate frontend developer currently building responsive and user-friendly web applications using React and Tailwind CSS. I’m continuously learning modern UI development practices and improving my skills in creating fast, accessible, and visually engaging interfaces. I enjoy collaborating on real-world projects that solve meaningful problems and help businesses create better user experiences. Right now, I’m looking for opportunities to contribute, grow, and deliver impactful frontend solutions.
 
 ## 🛠 Tech Stack
-Frontend: React, HTML, CSS, Tailwind  
+Frontend: React, Tailwind  
 Tools: Git, GitHub, REST APIs
 
 ## 📫 Contact Me
