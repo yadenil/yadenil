@@ -15,7 +15,7 @@ Frontend: React, Tailwind
 Tools: Git, GitHub, REST APIs
 
 ## 📫 Contact Me
-<a href="yadenilema3@gmail.com" title="Email">📧</a>
+Email: yadenilema3@gmail.com
 <!--
 **yadenil/yadenil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
